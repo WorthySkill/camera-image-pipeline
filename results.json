@@ -1,0 +1,19 @@
+{
+  "calibration": {
+    "photos": 13,
+    "rms_reprojection_error_px": 0.409,
+    "held_out_error_px": 0.311,
+    "focal_px": 536.5,
+    "row_bend_before_px": 1.13,
+    "row_bend_after_px": 0.17
+  },
+  "panorama": {
+    "photos": 6,
+    "ransac_inliers": "2662/3058",
+    "size_px": "3037x640"
+  },
+  "isp": {
+    "demosaic_bilinear_psnr_db": 27.66,
+    "demosaic_edge_aware_psnr_db": 33.44
+  }
+}
